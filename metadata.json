@@ -1,0 +1,6 @@
+{
+  "name": "Najot Ta'lim Elektron va Audio Kitoblar",
+  "description": "Najot Ta'lim o'quvchilari uchun maxsus tayyorlangan 1-11 sinf elektron hamda audio kitoblar, ta'limiy o'yinlar, do'stona suhbat xonasi va virtual hamyon tizimiga ega mukammal ta'lim platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
